@@ -1,5 +1,5 @@
 {
-  "actualizat": "2026-10-15",
+  "actualizat": "2026-12-10",
   "tva": 0.21,
   "furnizori": [
     {
@@ -24,10 +24,10 @@
       "componenta_furnizare": 0.2,
       "dezechilibru_estimat": 0,
       "nota": null,
-      "valabilitate": "23.09.2026 – 22.10.2026",
-      "sursa": "https://www.engie.ro/wp-content/uploads/2026/09/Oferta-Elec-Flexibil-B2C.pdf",
+      "valabilitate": "25.11.2026 – 22.12.2026",
+      "sursa": "https://www.engie.ro/wp-content/uploads/2026/11/Oferta-Elec-Flexibil-B2C.pdf",
       "sursa_oficiala": true,
-      "verificat": "2026-10-15",
+      "verificat": "2026-12-10",
       "monitor": {
         "pagina": "https://www.engie.ro/energie-electrica-cu-preturi-dinamice/",
         "pdf_regex": "https://www\\.engie\\.ro/wp-content/uploads/[0-9/]+Oferta-Elec-Flexibil-B2C[^\"']*\\.pdf",
@@ -42,10 +42,10 @@
       "componenta_furnizare": 0.19,
       "dezechilibru_estimat": 0.15,
       "nota": "Valoarea include componenta de furnizare (0,19 lei/kWh) și dezechilibrul estimat de furnizor (0,15 lei/kWh). Dezechilibrul real variază de la o lună la alta.",
-      "valabilitate": "01.10.2026 – 31.10.2026",
-      "sursa": "https://www.premierenergy.info/wp-content/uploads/2026/09/Premier-Oferta-Dinamic-_casnic-OEDC_10_2026.pdf",
+      "valabilitate": "01.12.2026 – 31.12.2026",
+      "sursa": "https://www.premierenergy.info/wp-content/uploads/2026/12/Premier-Oferta-Dinamic-_casnic-OEDC_12_2026.pdf",
       "sursa_oficiala": true,
-      "verificat": "2026-10-15",
+      "verificat": "2026-12-10",
       "monitor": {
         "pagina": "https://www.premierenergy.info/produse/",
         "pdf_regex": "https://www\\.premierenergy\\.info/wp-content/uploads/[0-9/]+Premier-Oferta-Dinamic-_casnic-OEDC_[0-9_]+\\.pdf",
@@ -60,13 +60,13 @@
       "componenta_furnizare": 0.149,
       "dezechilibru_estimat": 0,
       "nota": "La PPC, partea variabilă se calculează lunar, ca medie a prețurilor PZU orare ponderată cu consumul tău.",
-      "valabilitate": "01.10.2026 – 31.10.2026",
-      "sursa": "https://www.ppcenergy.ro/wp-content/uploads/oferta-variabila-ppce-oct-2026.pdf",
+      "valabilitate": "01.12.2026 – 31.12.2026",
+      "sursa": "https://www.ppcenergy.ro/wp-content/uploads/oferta-pzu-dec-2026.pdf",
       "sursa_oficiala": true,
-      "verificat": "2026-10-15",
+      "verificat": "2026-12-10",
       "monitor": {
         "pagina": "https://www.ppcenergy.ro/info-utile/oferte-preturi-pzu/",
-        "pdf_regex": "https://www\\.ppcenergy\\.ro/wp-content/uploads/oferta-variabila[^\"']*\\.pdf",
+        "pdf_regex": "https://www\\.ppcenergy\\.ro/wp-content/uploads/oferta-(?:variabila|pzu)[^\"']*\\.pdf",
         "valoare_regex": "energie electrica activ\\S* =\\s+([0-9]+[.,][0-9]+) lei/kWh"
       }
     },
@@ -78,10 +78,10 @@
       "componenta_furnizare": 0.125,
       "dezechilibru_estimat": 0,
       "nota": "Valoarea include și costul dezechilibrelor.",
-      "valabilitate": "ultima ofertă pentru casnici găsită: 01.10.2025 – 31.12.2025; aceeași valoare în oferta business 2026",
-      "sursa": "https://cdn.hidroelectrica.ro/cdn/furnizare/01_11/oferta_casnic_dinamic_dc-0110-3112-25_-cogen.pdf",
+      "valabilitate": "01.01.2026 – 31.12.2026",
+      "sursa": "https://cdn.hidroelectrica.ro/cdn/oferta_casnic_dinamic_dc5-0101-3112-26-.pdf",
       "sursa_oficiala": true,
-      "verificat": "2026-10-15",
+      "verificat": "2026-12-10",
       "monitor": null
     },
     {
@@ -95,18 +95,18 @@
       "valabilitate": null,
       "sursa": "https://www.electricafurnizare.ro/asistenta/doresc-sa-devin-client-electrica-furnizare-clienti-casnici-pret-dinamic/",
       "sursa_oficiala": true,
-      "verificat": "2026-10-15",
+      "verificat": "2026-12-10",
       "monitor": null
     }
   ],
   "tarife": {
-    "sursa": "Ofertele PPC Energie și Premier Energy pentru octombrie 2026 (tarife ANRE în vigoare)",
-    "verificat": "2026-10-15",
+    "sursa": "Ofertele ENGIE, Premier Energy și PPC Energie pentru decembrie 2026 (tarife ANRE în vigoare)",
+    "verificat": "2026-12-10",
     "comune": {
       "transport_tl": 0.03645,
       "servicii_sistem": 0.01272,
       "certificate_verzi": 0.0740192,
-      "cogenerare": 0.0145,
+      "cogenerare": 0.0157,
       "acciza": 0.00768,
       "cfd": 0.000144
     },

@@ -5,720 +5,720 @@
       "start": "2026-08-24T00:00:00+03:00",
       "end": "2026-08-24T00:15:00+03:00",
       "price_eur_mwh": 182.69,
-      "price_ron_kwh": 0.9281,
+      "price_ron_kwh": 0.9606,
       "is_negative": false
     },
     {
       "start": "2026-08-24T00:15:00+03:00",
       "end": "2026-08-24T00:30:00+03:00",
       "price_eur_mwh": 179.34,
-      "price_ron_kwh": 0.911,
+      "price_ron_kwh": 0.943,
       "is_negative": false
     },
     {
       "start": "2026-08-24T00:30:00+03:00",
       "end": "2026-08-24T00:45:00+03:00",
       "price_eur_mwh": 183.45,
-      "price_ron_kwh": 0.9319,
+      "price_ron_kwh": 0.9646,
       "is_negative": false
     },
     {
       "start": "2026-08-24T00:45:00+03:00",
       "end": "2026-08-24T01:00:00+03:00",
       "price_eur_mwh": 174.43,
-      "price_ron_kwh": 0.8861,
+      "price_ron_kwh": 0.9172,
       "is_negative": false
     },
     {
       "start": "2026-08-24T01:00:00+03:00",
       "end": "2026-08-24T01:15:00+03:00",
       "price_eur_mwh": 194.05,
-      "price_ron_kwh": 0.9858,
+      "price_ron_kwh": 1.0203,
       "is_negative": false
     },
     {
       "start": "2026-08-24T01:15:00+03:00",
       "end": "2026-08-24T01:30:00+03:00",
       "price_eur_mwh": 196.83,
-      "price_ron_kwh": 0.9999,
+      "price_ron_kwh": 1.035,
       "is_negative": false
     },
     {
       "start": "2026-08-24T01:30:00+03:00",
       "end": "2026-08-24T01:45:00+03:00",
       "price_eur_mwh": 187.25,
-      "price_ron_kwh": 0.9512,
+      "price_ron_kwh": 0.9846,
       "is_negative": false
     },
     {
       "start": "2026-08-24T01:45:00+03:00",
       "end": "2026-08-24T02:00:00+03:00",
       "price_eur_mwh": 160.41,
-      "price_ron_kwh": 0.8149,
+      "price_ron_kwh": 0.8435,
       "is_negative": false
     },
     {
       "start": "2026-08-24T02:00:00+03:00",
       "end": "2026-08-24T02:15:00+03:00",
       "price_eur_mwh": 178.17,
-      "price_ron_kwh": 0.9051,
+      "price_ron_kwh": 0.9368,
       "is_negative": false
     },
     {
       "start": "2026-08-24T02:15:00+03:00",
       "end": "2026-08-24T02:30:00+03:00",
       "price_eur_mwh": 182.85,
-      "price_ron_kwh": 0.9289,
+      "price_ron_kwh": 0.9614,
       "is_negative": false
     },
     {
       "start": "2026-08-24T02:30:00+03:00",
       "end": "2026-08-24T02:45:00+03:00",
       "price_eur_mwh": 153.54,
-      "price_ron_kwh": 0.78,
+      "price_ron_kwh": 0.8073,
       "is_negative": false
     },
     {
       "start": "2026-08-24T02:45:00+03:00",
       "end": "2026-08-24T03:00:00+03:00",
       "price_eur_mwh": 162.05,
-      "price_ron_kwh": 0.8232,
+      "price_ron_kwh": 0.8521,
       "is_negative": false
     },
     {
       "start": "2026-08-24T03:00:00+03:00",
       "end": "2026-08-24T03:15:00+03:00",
       "price_eur_mwh": 158.41,
-      "price_ron_kwh": 0.8047,
+      "price_ron_kwh": 0.8329,
       "is_negative": false
     },
     {
       "start": "2026-08-24T03:15:00+03:00",
       "end": "2026-08-24T03:30:00+03:00",
       "price_eur_mwh": 158.87,
-      "price_ron_kwh": 0.8071,
+      "price_ron_kwh": 0.8354,
       "is_negative": false
     },
     {
       "start": "2026-08-24T03:30:00+03:00",
       "end": "2026-08-24T03:45:00+03:00",
       "price_eur_mwh": 157.09,
-      "price_ron_kwh": 0.798,
+      "price_ron_kwh": 0.826,
       "is_negative": false
     },
     {
       "start": "2026-08-24T03:45:00+03:00",
       "end": "2026-08-24T04:00:00+03:00",
       "price_eur_mwh": 158.22,
-      "price_ron_kwh": 0.8038,
+      "price_ron_kwh": 0.8319,
       "is_negative": false
     },
     {
       "start": "2026-08-24T04:00:00+03:00",
       "end": "2026-08-24T04:15:00+03:00",
       "price_eur_mwh": 163.85,
-      "price_ron_kwh": 0.8324,
+      "price_ron_kwh": 0.8615,
       "is_negative": false
     },
     {
       "start": "2026-08-24T04:15:00+03:00",
       "end": "2026-08-24T04:30:00+03:00",
       "price_eur_mwh": 166.79,
-      "price_ron_kwh": 0.8473,
+      "price_ron_kwh": 0.877,
       "is_negative": false
     },
     {
       "start": "2026-08-24T04:30:00+03:00",
       "end": "2026-08-24T04:45:00+03:00",
       "price_eur_mwh": 161.87,
-      "price_ron_kwh": 0.8223,
+      "price_ron_kwh": 0.8511,
       "is_negative": false
     },
     {
       "start": "2026-08-24T04:45:00+03:00",
       "end": "2026-08-24T05:00:00+03:00",
       "price_eur_mwh": 156.99,
-      "price_ron_kwh": 0.7975,
+      "price_ron_kwh": 0.8255,
       "is_negative": false
     },
     {
       "start": "2026-08-24T05:00:00+03:00",
       "end": "2026-08-24T05:15:00+03:00",
       "price_eur_mwh": 152.28,
-      "price_ron_kwh": 0.7736,
+      "price_ron_kwh": 0.8007,
       "is_negative": false
     },
     {
       "start": "2026-08-24T05:15:00+03:00",
       "end": "2026-08-24T05:30:00+03:00",
       "price_eur_mwh": 155.62,
-      "price_ron_kwh": 0.7905,
+      "price_ron_kwh": 0.8183,
       "is_negative": false
     },
     {
       "start": "2026-08-24T05:30:00+03:00",
       "end": "2026-08-24T05:45:00+03:00",
       "price_eur_mwh": 158.08,
-      "price_ron_kwh": 0.803,
+      "price_ron_kwh": 0.8312,
       "is_negative": false
     },
     {
       "start": "2026-08-24T05:45:00+03:00",
       "end": "2026-08-24T06:00:00+03:00",
       "price_eur_mwh": 162.83,
-      "price_ron_kwh": 0.8272,
+      "price_ron_kwh": 0.8562,
       "is_negative": false
     },
     {
       "start": "2026-08-24T06:00:00+03:00",
       "end": "2026-08-24T06:15:00+03:00",
       "price_eur_mwh": 156.83,
-      "price_ron_kwh": 0.7967,
+      "price_ron_kwh": 0.8246,
       "is_negative": false
     },
     {
       "start": "2026-08-24T06:15:00+03:00",
       "end": "2026-08-24T06:30:00+03:00",
       "price_eur_mwh": 177.24,
-      "price_ron_kwh": 0.9004,
+      "price_ron_kwh": 0.9319,
       "is_negative": false
     },
     {
       "start": "2026-08-24T06:30:00+03:00",
       "end": "2026-08-24T06:45:00+03:00",
       "price_eur_mwh": 185.21,
-      "price_ron_kwh": 0.9409,
+      "price_ron_kwh": 0.9739,
       "is_negative": false
     },
     {
       "start": "2026-08-24T06:45:00+03:00",
       "end": "2026-08-24T07:00:00+03:00",
       "price_eur_mwh": 198.99,
-      "price_ron_kwh": 1.0109,
+      "price_ron_kwh": 1.0463,
       "is_negative": false
     },
     {
       "start": "2026-08-24T07:00:00+03:00",
       "end": "2026-08-24T07:15:00+03:00",
       "price_eur_mwh": 192.72,
-      "price_ron_kwh": 0.979,
+      "price_ron_kwh": 1.0133,
       "is_negative": false
     },
     {
       "start": "2026-08-24T07:15:00+03:00",
       "end": "2026-08-24T07:30:00+03:00",
       "price_eur_mwh": 203.78,
-      "price_ron_kwh": 1.0352,
+      "price_ron_kwh": 1.0715,
       "is_negative": false
     },
     {
       "start": "2026-08-24T07:30:00+03:00",
       "end": "2026-08-24T07:45:00+03:00",
       "price_eur_mwh": 212.26,
-      "price_ron_kwh": 1.0783,
+      "price_ron_kwh": 1.1161,
       "is_negative": false
     },
     {
       "start": "2026-08-24T07:45:00+03:00",
       "end": "2026-08-24T08:00:00+03:00",
       "price_eur_mwh": 213.24,
-      "price_ron_kwh": 1.0833,
+      "price_ron_kwh": 1.1212,
       "is_negative": false
     },
     {
       "start": "2026-08-24T08:00:00+03:00",
       "end": "2026-08-24T08:15:00+03:00",
       "price_eur_mwh": 222.63,
-      "price_ron_kwh": 1.131,
+      "price_ron_kwh": 1.1706,
       "is_negative": false
     },
     {
       "start": "2026-08-24T08:15:00+03:00",
       "end": "2026-08-24T08:30:00+03:00",
       "price_eur_mwh": 214.26,
-      "price_ron_kwh": 1.0884,
+      "price_ron_kwh": 1.1266,
       "is_negative": false
     },
     {
       "start": "2026-08-24T08:30:00+03:00",
       "end": "2026-08-24T08:45:00+03:00",
       "price_eur_mwh": 199.91,
-      "price_ron_kwh": 1.0155,
+      "price_ron_kwh": 1.0511,
       "is_negative": false
     },
     {
       "start": "2026-08-24T08:45:00+03:00",
       "end": "2026-08-24T09:00:00+03:00",
       "price_eur_mwh": 178.06,
-      "price_ron_kwh": 0.9045,
+      "price_ron_kwh": 0.9363,
       "is_negative": false
     },
     {
       "start": "2026-08-24T09:00:00+03:00",
       "end": "2026-08-24T09:15:00+03:00",
       "price_eur_mwh": 203.61,
-      "price_ron_kwh": 1.0343,
+      "price_ron_kwh": 1.0706,
       "is_negative": false
     },
     {
       "start": "2026-08-24T09:15:00+03:00",
       "end": "2026-08-24T09:30:00+03:00",
       "price_eur_mwh": 178.37,
-      "price_ron_kwh": 0.9061,
+      "price_ron_kwh": 0.9379,
       "is_negative": false
     },
     {
       "start": "2026-08-24T09:30:00+03:00",
       "end": "2026-08-24T09:45:00+03:00",
       "price_eur_mwh": 168.57,
-      "price_ron_kwh": 0.8563,
+      "price_ron_kwh": 0.8864,
       "is_negative": false
     },
     {
       "start": "2026-08-24T09:45:00+03:00",
       "end": "2026-08-24T10:00:00+03:00",
       "price_eur_mwh": 150.05,
-      "price_ron_kwh": 0.7623,
+      "price_ron_kwh": 0.789,
       "is_negative": false
     },
     {
       "start": "2026-08-24T10:00:00+03:00",
       "end": "2026-08-24T10:15:00+03:00",
       "price_eur_mwh": 179.9,
-      "price_ron_kwh": 0.9139,
+      "price_ron_kwh": 0.9459,
       "is_negative": false
     },
     {
       "start": "2026-08-24T10:15:00+03:00",
       "end": "2026-08-24T10:30:00+03:00",
       "price_eur_mwh": 151.73,
-      "price_ron_kwh": 0.7708,
+      "price_ron_kwh": 0.7978,
       "is_negative": false
     },
     {
       "start": "2026-08-24T10:30:00+03:00",
       "end": "2026-08-24T10:45:00+03:00",
       "price_eur_mwh": 119.39,
-      "price_ron_kwh": 0.6065,
+      "price_ron_kwh": 0.6278,
       "is_negative": false
     },
     {
       "start": "2026-08-24T10:45:00+03:00",
       "end": "2026-08-24T11:00:00+03:00",
       "price_eur_mwh": 102.02,
-      "price_ron_kwh": 0.5183,
+      "price_ron_kwh": 0.5364,
       "is_negative": false
     },
     {
       "start": "2026-08-24T11:00:00+03:00",
       "end": "2026-08-24T11:15:00+03:00",
       "price_eur_mwh": 143.54,
-      "price_ron_kwh": 0.7292,
+      "price_ron_kwh": 0.7547,
       "is_negative": false
     },
     {
       "start": "2026-08-24T11:15:00+03:00",
       "end": "2026-08-24T11:30:00+03:00",
       "price_eur_mwh": 128.85,
-      "price_ron_kwh": 0.6546,
+      "price_ron_kwh": 0.6775,
       "is_negative": false
     },
     {
       "start": "2026-08-24T11:30:00+03:00",
       "end": "2026-08-24T11:45:00+03:00",
       "price_eur_mwh": 120.18,
-      "price_ron_kwh": 0.6105,
+      "price_ron_kwh": 0.6319,
       "is_negative": false
     },
     {
       "start": "2026-08-24T11:45:00+03:00",
       "end": "2026-08-24T12:00:00+03:00",
       "price_eur_mwh": 100.54,
-      "price_ron_kwh": 0.5107,
+      "price_ron_kwh": 0.5286,
       "is_negative": false
     },
     {
       "start": "2026-08-24T12:00:00+03:00",
       "end": "2026-08-24T12:15:00+03:00",
       "price_eur_mwh": 128.66,
-      "price_ron_kwh": 0.6536,
+      "price_ron_kwh": 0.6765,
       "is_negative": false
     },
     {
       "start": "2026-08-24T12:15:00+03:00",
       "end": "2026-08-24T12:30:00+03:00",
       "price_eur_mwh": 108.56,
-      "price_ron_kwh": 0.5515,
+      "price_ron_kwh": 0.5708,
       "is_negative": false
     },
     {
       "start": "2026-08-24T12:30:00+03:00",
       "end": "2026-08-24T12:45:00+03:00",
       "price_eur_mwh": 99.38,
-      "price_ron_kwh": 0.5049,
+      "price_ron_kwh": 0.5225,
       "is_negative": false
     },
     {
       "start": "2026-08-24T12:45:00+03:00",
       "end": "2026-08-24T13:00:00+03:00",
       "price_eur_mwh": 86.73,
-      "price_ron_kwh": 0.4406,
+      "price_ron_kwh": 0.456,
       "is_negative": false
     },
     {
       "start": "2026-08-24T13:00:00+03:00",
       "end": "2026-08-24T13:15:00+03:00",
       "price_eur_mwh": 85.05,
-      "price_ron_kwh": 0.4321,
+      "price_ron_kwh": 0.4472,
       "is_negative": false
     },
     {
       "start": "2026-08-24T13:15:00+03:00",
       "end": "2026-08-24T13:30:00+03:00",
       "price_eur_mwh": 83.95,
-      "price_ron_kwh": 0.4265,
+      "price_ron_kwh": 0.4414,
       "is_negative": false
     },
     {
       "start": "2026-08-24T13:30:00+03:00",
       "end": "2026-08-24T13:45:00+03:00",
       "price_eur_mwh": 83.37,
-      "price_ron_kwh": 0.4235,
+      "price_ron_kwh": 0.4384,
       "is_negative": false
     },
     {
       "start": "2026-08-24T13:45:00+03:00",
       "end": "2026-08-24T14:00:00+03:00",
       "price_eur_mwh": 85.01,
-      "price_ron_kwh": 0.4319,
+      "price_ron_kwh": 0.447,
       "is_negative": false
     },
     {
       "start": "2026-08-24T14:00:00+03:00",
       "end": "2026-08-24T14:15:00+03:00",
       "price_eur_mwh": 85.05,
-      "price_ron_kwh": 0.4321,
+      "price_ron_kwh": 0.4472,
       "is_negative": false
     },
     {
       "start": "2026-08-24T14:15:00+03:00",
       "end": "2026-08-24T14:30:00+03:00",
       "price_eur_mwh": 85,
-      "price_ron_kwh": 0.4318,
+      "price_ron_kwh": 0.4469,
       "is_negative": false
     },
     {
       "start": "2026-08-24T14:30:00+03:00",
       "end": "2026-08-24T14:45:00+03:00",
       "price_eur_mwh": 90.73,
-      "price_ron_kwh": 0.4609,
+      "price_ron_kwh": 0.4771,
       "is_negative": false
     },
     {
       "start": "2026-08-24T14:45:00+03:00",
       "end": "2026-08-24T15:00:00+03:00",
       "price_eur_mwh": 94.27,
-      "price_ron_kwh": 0.4789,
+      "price_ron_kwh": 0.4957,
       "is_negative": false
     },
     {
       "start": "2026-08-24T15:00:00+03:00",
       "end": "2026-08-24T15:15:00+03:00",
       "price_eur_mwh": 84.85,
-      "price_ron_kwh": 0.431,
+      "price_ron_kwh": 0.4461,
       "is_negative": false
     },
     {
       "start": "2026-08-24T15:15:00+03:00",
       "end": "2026-08-24T15:30:00+03:00",
       "price_eur_mwh": 94.9,
-      "price_ron_kwh": 0.4821,
+      "price_ron_kwh": 0.499,
       "is_negative": false
     },
     {
       "start": "2026-08-24T15:30:00+03:00",
       "end": "2026-08-24T15:45:00+03:00",
       "price_eur_mwh": 96.76,
-      "price_ron_kwh": 0.4915,
+      "price_ron_kwh": 0.5088,
       "is_negative": false
     },
     {
       "start": "2026-08-24T15:45:00+03:00",
       "end": "2026-08-24T16:00:00+03:00",
       "price_eur_mwh": 122.58,
-      "price_ron_kwh": 0.6227,
+      "price_ron_kwh": 0.6445,
       "is_negative": false
     },
     {
       "start": "2026-08-24T16:00:00+03:00",
       "end": "2026-08-24T16:15:00+03:00",
       "price_eur_mwh": 88.67,
-      "price_ron_kwh": 0.4504,
+      "price_ron_kwh": 0.4662,
       "is_negative": false
     },
     {
       "start": "2026-08-24T16:15:00+03:00",
       "end": "2026-08-24T16:30:00+03:00",
       "price_eur_mwh": 112.99,
-      "price_ron_kwh": 0.574,
+      "price_ron_kwh": 0.5941,
       "is_negative": false
     },
     {
       "start": "2026-08-24T16:30:00+03:00",
       "end": "2026-08-24T16:45:00+03:00",
       "price_eur_mwh": 123.21,
-      "price_ron_kwh": 0.6259,
+      "price_ron_kwh": 0.6479,
       "is_negative": false
     },
     {
       "start": "2026-08-24T16:45:00+03:00",
       "end": "2026-08-24T17:00:00+03:00",
       "price_eur_mwh": 145.45,
-      "price_ron_kwh": 0.7389,
+      "price_ron_kwh": 0.7648,
       "is_negative": false
     },
     {
       "start": "2026-08-24T17:00:00+03:00",
       "end": "2026-08-24T17:15:00+03:00",
       "price_eur_mwh": 120.54,
-      "price_ron_kwh": 0.6123,
+      "price_ron_kwh": 0.6338,
       "is_negative": false
     },
     {
       "start": "2026-08-24T17:15:00+03:00",
       "end": "2026-08-24T17:30:00+03:00",
       "price_eur_mwh": 134.95,
-      "price_ron_kwh": 0.6855,
+      "price_ron_kwh": 0.7096,
       "is_negative": false
     },
     {
       "start": "2026-08-24T17:30:00+03:00",
       "end": "2026-08-24T17:45:00+03:00",
       "price_eur_mwh": 157.89,
-      "price_ron_kwh": 0.8021,
+      "price_ron_kwh": 0.8302,
       "is_negative": false
     },
     {
       "start": "2026-08-24T17:45:00+03:00",
       "end": "2026-08-24T18:00:00+03:00",
       "price_eur_mwh": 193.17,
-      "price_ron_kwh": 0.9813,
+      "price_ron_kwh": 1.0157,
       "is_negative": false
     },
     {
       "start": "2026-08-24T18:00:00+03:00",
       "end": "2026-08-24T18:15:00+03:00",
       "price_eur_mwh": 192.5,
-      "price_ron_kwh": 0.9779,
+      "price_ron_kwh": 1.0122,
       "is_negative": false
     },
     {
       "start": "2026-08-24T18:15:00+03:00",
       "end": "2026-08-24T18:30:00+03:00",
       "price_eur_mwh": 205.33,
-      "price_ron_kwh": 1.0431,
+      "price_ron_kwh": 1.0796,
       "is_negative": false
     },
     {
       "start": "2026-08-24T18:30:00+03:00",
       "end": "2026-08-24T18:45:00+03:00",
       "price_eur_mwh": 210.77,
-      "price_ron_kwh": 1.0707,
+      "price_ron_kwh": 1.1082,
       "is_negative": false
     },
     {
       "start": "2026-08-24T18:45:00+03:00",
       "end": "2026-08-24T19:00:00+03:00",
       "price_eur_mwh": 219.2,
-      "price_ron_kwh": 1.1135,
+      "price_ron_kwh": 1.1526,
       "is_negative": false
     },
     {
       "start": "2026-08-24T19:00:00+03:00",
       "end": "2026-08-24T19:15:00+03:00",
       "price_eur_mwh": 216.46,
-      "price_ron_kwh": 1.0996,
+      "price_ron_kwh": 1.1382,
       "is_negative": false
     },
     {
       "start": "2026-08-24T19:15:00+03:00",
       "end": "2026-08-24T19:30:00+03:00",
       "price_eur_mwh": 227.18,
-      "price_ron_kwh": 1.1541,
+      "price_ron_kwh": 1.1945,
       "is_negative": false
     },
     {
       "start": "2026-08-24T19:30:00+03:00",
       "end": "2026-08-24T19:45:00+03:00",
       "price_eur_mwh": 233.62,
-      "price_ron_kwh": 1.1868,
+      "price_ron_kwh": 1.2284,
       "is_negative": false
     },
     {
       "start": "2026-08-24T19:45:00+03:00",
       "end": "2026-08-24T20:00:00+03:00",
       "price_eur_mwh": 244.31,
-      "price_ron_kwh": 1.2411,
+      "price_ron_kwh": 1.2846,
       "is_negative": false
     },
     {
       "start": "2026-08-24T20:00:00+03:00",
       "end": "2026-08-24T20:15:00+03:00",
       "price_eur_mwh": 246.72,
-      "price_ron_kwh": 1.2533,
+      "price_ron_kwh": 1.2973,
       "is_negative": false
     },
     {
       "start": "2026-08-24T20:15:00+03:00",
       "end": "2026-08-24T20:30:00+03:00",
       "price_eur_mwh": 243.81,
-      "price_ron_kwh": 1.2386,
+      "price_ron_kwh": 1.282,
       "is_negative": false
     },
     {
       "start": "2026-08-24T20:30:00+03:00",
       "end": "2026-08-24T20:45:00+03:00",
       "price_eur_mwh": 245.99,
-      "price_ron_kwh": 1.2496,
+      "price_ron_kwh": 1.2934,
       "is_negative": false
     },
     {
       "start": "2026-08-24T20:45:00+03:00",
       "end": "2026-08-24T21:00:00+03:00",
       "price_eur_mwh": 251.03,
-      "price_ron_kwh": 1.2752,
+      "price_ron_kwh": 1.3199,
       "is_negative": false
     },
     {
       "start": "2026-08-24T21:00:00+03:00",
       "end": "2026-08-24T21:15:00+03:00",
       "price_eur_mwh": 265.75,
-      "price_ron_kwh": 1.35,
+      "price_ron_kwh": 1.3973,
       "is_negative": false
     },
     {
       "start": "2026-08-24T21:15:00+03:00",
       "end": "2026-08-24T21:30:00+03:00",
       "price_eur_mwh": 252.47,
-      "price_ron_kwh": 1.2825,
+      "price_ron_kwh": 1.3275,
       "is_negative": false
     },
     {
       "start": "2026-08-24T21:30:00+03:00",
       "end": "2026-08-24T21:45:00+03:00",
       "price_eur_mwh": 256.08,
-      "price_ron_kwh": 1.3009,
+      "price_ron_kwh": 1.3465,
       "is_negative": false
     },
     {
       "start": "2026-08-24T21:45:00+03:00",
       "end": "2026-08-24T22:00:00+03:00",
       "price_eur_mwh": 264.05,
-      "price_ron_kwh": 1.3414,
+      "price_ron_kwh": 1.3884,
       "is_negative": false
     },
     {
       "start": "2026-08-24T22:00:00+03:00",
       "end": "2026-08-24T22:15:00+03:00",
       "price_eur_mwh": 226.21,
-      "price_ron_kwh": 1.1491,
+      "price_ron_kwh": 1.1894,
       "is_negative": false
     },
     {
       "start": "2026-08-24T22:15:00+03:00",
       "end": "2026-08-24T22:30:00+03:00",
       "price_eur_mwh": 231.71,
-      "price_ron_kwh": 1.1771,
+      "price_ron_kwh": 1.2184,
       "is_negative": false
     },
     {
       "start": "2026-08-24T22:30:00+03:00",
       "end": "2026-08-24T22:45:00+03:00",
       "price_eur_mwh": 211.06,
-      "price_ron_kwh": 1.0722,
+      "price_ron_kwh": 1.1098,
       "is_negative": false
     },
     {
       "start": "2026-08-24T22:45:00+03:00",
       "end": "2026-08-24T23:00:00+03:00",
       "price_eur_mwh": 188.65,
-      "price_ron_kwh": 0.9583,
+      "price_ron_kwh": 0.9919,
       "is_negative": false
     },
     {
       "start": "2026-08-24T23:00:00+03:00",
       "end": "2026-08-24T23:15:00+03:00",
       "price_eur_mwh": 249.32,
-      "price_ron_kwh": 1.2665,
+      "price_ron_kwh": 1.3109,
       "is_negative": false
     },
     {
       "start": "2026-08-24T23:15:00+03:00",
       "end": "2026-08-24T23:30:00+03:00",
       "price_eur_mwh": 243.86,
-      "price_ron_kwh": 1.2388,
+      "price_ron_kwh": 1.2822,
       "is_negative": false
     },
     {
       "start": "2026-08-24T23:30:00+03:00",
       "end": "2026-08-24T23:45:00+03:00",
       "price_eur_mwh": 226.05,
-      "price_ron_kwh": 1.1483,
+      "price_ron_kwh": 1.1886,
       "is_negative": false
     },
     {
       "start": "2026-08-24T23:45:00+03:00",
       "end": "2026-08-25T00:00:00+03:00",
       "price_eur_mwh": 235.22,
-      "price_ron_kwh": 1.1949,
+      "price_ron_kwh": 1.2368,
       "is_negative": false
     }
   ],
   "interval_count": 96,
-  "avg_ron_kwh": 0.864,
-  "min_ron_kwh": 0.4235,
-  "max_ron_kwh": 1.35,
+  "avg_ron_kwh": 0.8942,
+  "min_ron_kwh": 0.4384,
+  "max_ron_kwh": 1.3973,
   "cheapest_intervals": [
     {
       "start": "2026-08-24T13:30:00+03:00",
       "end": "2026-08-24T13:45:00+03:00",
       "price_eur_mwh": 83.37,
-      "price_ron_kwh": 0.4235,
+      "price_ron_kwh": 0.4384,
       "is_negative": false
     },
     {
       "start": "2026-08-24T13:15:00+03:00",
       "end": "2026-08-24T13:30:00+03:00",
       "price_eur_mwh": 83.95,
-      "price_ron_kwh": 0.4265,
+      "price_ron_kwh": 0.4414,
       "is_negative": false
     },
     {
       "start": "2026-08-24T15:00:00+03:00",
       "end": "2026-08-24T15:15:00+03:00",
       "price_eur_mwh": 84.85,
-      "price_ron_kwh": 0.431,
+      "price_ron_kwh": 0.4461,
       "is_negative": false
     },
     {
       "start": "2026-08-24T14:15:00+03:00",
       "end": "2026-08-24T14:30:00+03:00",
       "price_eur_mwh": 85,
-      "price_ron_kwh": 0.4318,
+      "price_ron_kwh": 0.4469,
       "is_negative": false
     },
     {
       "start": "2026-08-24T13:45:00+03:00",
       "end": "2026-08-24T14:00:00+03:00",
       "price_eur_mwh": 85.01,
-      "price_ron_kwh": 0.4319,
+      "price_ron_kwh": 0.447,
       "is_negative": false
     },
     {
       "start": "2026-08-24T13:00:00+03:00",
       "end": "2026-08-24T13:15:00+03:00",
       "price_eur_mwh": 85.05,
-      "price_ron_kwh": 0.4321,
+      "price_ron_kwh": 0.4472,
       "is_negative": false
     }
   ],
@@ -727,42 +727,42 @@
       "start": "2026-08-24T21:00:00+03:00",
       "end": "2026-08-24T21:15:00+03:00",
       "price_eur_mwh": 265.75,
-      "price_ron_kwh": 1.35,
+      "price_ron_kwh": 1.3973,
       "is_negative": false
     },
     {
       "start": "2026-08-24T21:45:00+03:00",
       "end": "2026-08-24T22:00:00+03:00",
       "price_eur_mwh": 264.05,
-      "price_ron_kwh": 1.3414,
+      "price_ron_kwh": 1.3884,
       "is_negative": false
     },
     {
       "start": "2026-08-24T21:30:00+03:00",
       "end": "2026-08-24T21:45:00+03:00",
       "price_eur_mwh": 256.08,
-      "price_ron_kwh": 1.3009,
+      "price_ron_kwh": 1.3465,
       "is_negative": false
     },
     {
       "start": "2026-08-24T21:15:00+03:00",
       "end": "2026-08-24T21:30:00+03:00",
       "price_eur_mwh": 252.47,
-      "price_ron_kwh": 1.2825,
+      "price_ron_kwh": 1.3275,
       "is_negative": false
     },
     {
       "start": "2026-08-24T20:45:00+03:00",
       "end": "2026-08-24T21:00:00+03:00",
       "price_eur_mwh": 251.03,
-      "price_ron_kwh": 1.2752,
+      "price_ron_kwh": 1.3199,
       "is_negative": false
     },
     {
       "start": "2026-08-24T23:00:00+03:00",
       "end": "2026-08-24T23:15:00+03:00",
       "price_eur_mwh": 249.32,
-      "price_ron_kwh": 1.2665,
+      "price_ron_kwh": 1.3109,
       "is_negative": false
     }
   ],
