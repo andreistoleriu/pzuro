@@ -26,6 +26,7 @@ EDGE CASES tratate explicit (vezi comentarii inline mai jos):
 import json
 import logging
 import os
+import re
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -43,7 +44,12 @@ log = logging.getLogger("fetch_prices")
 
 TZ = "Europe/Bucharest"
 ZONE = "RO"  # entsoe-py mapeaza intern la EIC 10YRO-TEL------P
-DEFAULT_EUR_RON_RATE = 5.08  # fallback folosit doar daca BNR e indisponibil
+# Feed-ul zilnic BNR. Adresa veche (www.bnr.ro/nbrfxrates.xml) redirectioneaza
+# din august 2026 spre prima pagina a site-ului (HTML), asa ca pipeline-ul a
+# folosit luni la rand cursul de rezerva fara sa observe nimeni.
+BNR_URL = "https://curs.bnr.ro/nbrfxrates.xml"
+# fallback folosit doar daca BNR e indisponibil; tine-l aproape de cursul real
+DEFAULT_EUR_RON_RATE = 5.35
 HISTORY_MAX_DAYS = 60
 # o zi normala are 96 de intervale de 15 min (92 sau 100 doar in zilele cu
 # schimbarea orei) -- orice raspuns cu mult mai putine intervale inseamna
@@ -61,20 +67,24 @@ STATS_FILE = DATA_DIR / "stats.json"
 STATS_WINDOW_DAYS = 30
 
 
+def parse_bnr_eur(xml: str) -> float | None:
+    """Cursul EUR din feed-ul BNR (<Rate currency="EUR">5.0870</Rate>).
+    None daca raspunsul nu contine cursul (de ex. o pagina HTML)."""
+    match = re.search(r'<Rate currency="EUR"[^>]*>([\d.]+)</Rate>', xml)
+    return float(match.group(1)) if match else None
+
+
 def get_eur_ron_rate() -> tuple[float, str]:
     """Curs EUR->RON de la BNR (sursa oficiala). Fallback pe o valoare fixa
     daca feed-ul nu raspunde, cu sursa marcata explicit in output -- nu
     vrem sa lasam impresia gresita ca avem mereu curs live."""
     try:
-        resp = requests.get("https://www.bnr.ro/nbrfxrates.xml", timeout=10)
+        resp = requests.get(BNR_URL, timeout=10)
         resp.raise_for_status()
-        # Format simplu: <Rate currency="EUR">4.9760</Rate> in feed-ul zilnic BNR
-        import re
-
-        match = re.search(r'currency="EUR"[^>]*>([\d.]+)<', resp.text)
-        if match:
-            return float(match.group(1)), "bnr.ro"
-        log.warning("Nu am gasit cursul EUR in raspunsul BNR, folosesc fallback.")
+        rate = parse_bnr_eur(resp.text)
+        if rate is not None:
+            return rate, "bnr.ro"
+        log.warning("Nu am gasit cursul EUR in raspunsul BNR (%s), folosesc fallback.", resp.url)
     except Exception as exc:  # noqa: BLE001 - vrem fallback pe orice eroare de retea/parsare
         log.warning("Curs BNR indisponibil (%s), folosesc fallback.", exc)
     return DEFAULT_EUR_RON_RATE, "fallback"

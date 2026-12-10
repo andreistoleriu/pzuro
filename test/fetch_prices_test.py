@@ -16,6 +16,23 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import fetch_prices  # noqa: E402
 
 
+class ParseBnrEurTest(unittest.TestCase):
+    def test_reads_eur_rate_from_feed(self):
+        xml = (
+            '<DataSet><Body><Cube date="2026-12-10">'
+            '<Rate currency="AED">1.1793</Rate>'
+            '<Rate currency="EUR">5.3497</Rate>'
+            '<Rate currency="HUF" multiplier="100">1.3866</Rate>'
+            "</Cube></Body></DataSet>"
+        )
+        self.assertEqual(fetch_prices.parse_bnr_eur(xml), 5.3497)
+
+    def test_html_page_returns_none(self):
+        # adresa veche a feed-ului redirectiona spre prima pagina BNR
+        html = '<!doctype html><html lang="ro"><title>BNR</title><a href="curs">curs valutar EUR</a></html>'
+        self.assertIsNone(fetch_prices.parse_bnr_eur(html))
+
+
 class SeriesToIntervalsTest(unittest.TestCase):
     def test_converts_eur_mwh_to_ron_kwh(self):
         index = pd.date_range("2026-06-01 00:00", periods=2, freq="15min", tz="Europe/Bucharest")
