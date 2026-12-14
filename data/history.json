@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-10-13",
-    "avg_ron_kwh": 1.169,
-    "min_ron_kwh": 0.8138,
-    "max_ron_kwh": 1.5538,
-    "complete": true
-  },
-  {
     "date": "2026-10-14",
     "avg_ron_kwh": 1.1826,
     "min_ron_kwh": 0.9102,
@@ -417,6 +410,13 @@
     "avg_ron_kwh": 1.2021,
     "min_ron_kwh": 0.718,
     "max_ron_kwh": 2.0789,
+    "complete": true
+  },
+  {
+    "date": "2026-12-14",
+    "avg_ron_kwh": 1.8211,
+    "min_ron_kwh": 0.826,
+    "max_ron_kwh": 3.1472,
     "complete": true
   }
 ]
